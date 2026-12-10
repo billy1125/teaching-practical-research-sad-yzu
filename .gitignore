@@ -1,0 +1,22 @@
+# Claude Code notes (all folders)
+CLAUDE.md
+
+# SQLite temp files (database.db itself is tracked on purpose)
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Node.js (no packages are used; keep accidental installs out)
+node_modules/
+npm-debug.log*
+*.log
+
+# UI test screenshots, if saved inside the repo
+screenshots/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
