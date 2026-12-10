@@ -23,13 +23,13 @@
 
 | 工管情境系統 | 情境模擬遊戲 | 領域 | 系統內容 | 期末變更需求 |
 |---|---|---|---|---|
-| 品質異常回報管理系統<br>`quality` | 《毛邊又回來了》<br>`quality-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/quality-game/index.html) | 品質管理 | 射出成型廠品保課登記異常、指派責任單位、登錄對策並結案；9 個畫面、5 張資料表 | 對策確認與退回 |
-| 倉庫盤點管理系統<br>`inventory` | 《帳上說有幾個》<br>`inventory-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/inventory-game/index.html) | 物料與倉儲 | 家具製造廠資材倉庫登錄出入庫，建立盤點單、輸入實盤數量並結案調帳；7 個畫面、5 張資料表 | 覆盤與差異核准 |
-| 設備保養紀錄管理系統<br>`maintenance` | 《下次保養是哪天》<br>`maintenance-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/maintenance-game/index.html) | 設備維護 | 金屬加工廠設備課設定保養計畫、登錄保養結果並算出下次應保養日；8 個畫面、5 張資料表 | 年度保養計畫與逾期紀錄 |
-| 員工教育訓練紀錄系統<br>`training` | 《誰上過這堂課》<br>`training-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/training-game/index.html) | 人力資源與工安 | 金屬加工廠管理部開設訓練梯次、受理報名並登錄結訓結果；8 個畫面、4 張資料表 | 應受訓與到期追蹤 |
-| 工單分派管理系統<br>`workorder` | 《這張單做到哪》<br>`workorder-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/workorder-game/index.html) | 生產管理 | 自行車零件加工廠生管課開立工單並派工，組長回報開工、完工與良品及不良數；8 個畫面、4 張資料表 | 分批報工與工時 |
-| 工廠訪客進出登記系統（教師示範）<br>`visitor` | 《今天誰還在廠》<br>`visitor-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/visitor-game/index.html) | — | 電子零件廠櫃台登記訪客來訪、發證與離廠；9 個畫面、5 張資料表 | 三項，供第 10 週示範：來訪預約與受訪員工確認、未離廠追蹤、當日訪客總覽與匯出 |
-| 工廠訪客進出登記系統（修改版）<br>`visitor-revised` | — | — | `visitor` 依上列三項變更需求修改後的版本，供教師示範修改實作；12 個畫面、7 張資料表 | — |
+| 品質異常回報管理系統<br>[`quality`](example-systems/quality/README.md) | 《毛邊又回來了》<br>`quality-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/quality-game/index.html) | 品質管理 | 射出成型廠品保課登記異常、指派責任單位、登錄對策並結案；9 個畫面、5 張資料表 | 對策確認與退回 |
+| 倉庫盤點管理系統<br>[`inventory`](example-systems/inventory/README.md) | 《帳上說有幾個》<br>`inventory-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/inventory-game/index.html) | 物料與倉儲 | 家具製造廠資材倉庫登錄出入庫，建立盤點單、輸入實盤數量並結案調帳；7 個畫面、5 張資料表 | 覆盤與差異核准 |
+| 設備保養紀錄管理系統<br>[`maintenance`](example-systems/maintenance/README.md) | 《下次保養是哪天》<br>`maintenance-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/maintenance-game/index.html) | 設備維護 | 金屬加工廠設備課設定保養計畫、登錄保養結果並算出下次應保養日；8 個畫面、5 張資料表 | 年度保養計畫與逾期紀錄 |
+| 員工教育訓練紀錄系統<br>[`training`](example-systems/training/README.md) | 《誰上過這堂課》<br>`training-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/training-game/index.html) | 人力資源與工安 | 金屬加工廠管理部開設訓練梯次、受理報名並登錄結訓結果；8 個畫面、4 張資料表 | 應受訓與到期追蹤 |
+| 工單分派管理系統<br>[`workorder`](example-systems/workorder/README.md) | 《這張單做到哪》<br>`workorder-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/workorder-game/index.html) | 生產管理 | 自行車零件加工廠生管課開立工單並派工，組長回報開工、完工與良品及不良數；8 個畫面、4 張資料表 | 分批報工與工時 |
+| 工廠訪客進出登記系統（教師示範）<br>[`visitor`](example-systems/visitor/README.md) | 《今天誰還在廠》<br>`visitor-game`<br>[線上遊玩](https://billy1125.github.io/teaching-practical-research-sad-yzu/example-systems-games/visitor-game/index.html) | — | 電子零件廠櫃台登記訪客來訪、發證與離廠；9 個畫面、5 張資料表 | 三項，供第 10 週示範：來訪預約與受訪員工確認、未離廠追蹤、當日訪客總覽與匯出 |
+| 工廠訪客進出登記系統（修改版）<br>[`visitor-revised`](example-systems/visitor-revised/README.md) | — | — | `visitor` 依上列三項變更需求修改後的版本，供教師示範修改實作；12 個畫面、7 張資料表 | — |
 
 系統程式位於 `example-systems/`，遊戲程式位於 `example-systems-games/`。
 
