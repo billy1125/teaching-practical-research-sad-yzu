@@ -12,7 +12,7 @@
 | 技術 | 畫面用 HTML + CSS + JavaScript；資料存在 SQLite 資料庫檔 `database.db`；一支 Node.js 小程式 `server.js` 負責讀寫資料庫 |
 | 執行位置 | 你自己的電腦（本機端），不需要網路 |
 
-這是**期末題目的既有系統**，抽到這一題的組別要分析它，並依[修改需求提案書](../Change-Proposals/Maintenance-System-Change-Proposal.md)提出修改建議。
+這是**期末題目的既有系統**，抽到這一題的組別要分析它，並依[修改需求提案書](../../change-proposals/maintenance-change-proposal.md)提出修改建議。
 
 ---
 
